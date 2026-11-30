@@ -6,8 +6,8 @@
   <title>Rafael Tobías Genao · Senior .NET &amp; Azure Engineer</title>
   <meta name="description" content="Senior full stack engineer with 9+ years building secure .NET, Azure and Angular systems for banking, healthcare and government. HR, payroll and ERP integrations (ADP, Paylocity, Greenhouse, CMiC), APIs and data pipelines. Remote, UTC-4.">
   <meta name="author" content="Rafael Tobías Genao">
-  <meta name="theme-color" content="#0b0d12" media="(prefers-color-scheme: dark)">
-  <meta name="theme-color" content="#f7f7fa" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0b0d14" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#f5f7fa" media="(prefers-color-scheme: light)">
 
   <meta property="og:type" content="profile">
   <meta property="og:title" content="Rafael Tobías Genao · Senior .NET & Azure Engineer">
@@ -20,7 +20,7 @@
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/styles.css">
 
   <script>
@@ -86,10 +86,10 @@
     <section class="hero">
       <div class="wrap hero-grid">
         <div class="hero-copy">
-          <h1>I build secure <span class="accent">.NET &amp; Azure</span> systems, and integrations that don't fail quietly.</h1>
+          <h1>I build secure .NET &amp; Azure systems, and integrations that don't fail quietly</h1>
           <p class="lead">
-            Senior full stack engineer with <strong>9+ years</strong> shipping enterprise software for
-            <strong>banking, healthcare and government</strong>. For US companies I connect
+            Senior full stack engineer with 9+ years shipping enterprise software for
+            banking, healthcare and government. For US companies I connect
             <strong>HR, payroll and ERP platforms</strong> (ADP, Paylocity, Greenhouse, CMiC) on Azure,
             and I secure systems to the standards regulated teams need.
           </p>
@@ -114,10 +114,6 @@
             <li>
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H8l-4 4Z"/></svg>
               English &amp; Spanish
-            </li>
-            <li>
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 3 5 14h6l-1 7 8-11h-6Z"/></svg>
-              Usually replies within 4 hours
             </li>
           </ul>
         </div>
@@ -174,12 +170,9 @@
         <figure class="quote">
           <svg class="quote-mark" viewBox="0 0 48 36" aria-hidden="true"><path d="M0 36V20C0 8 7 1 19 0v7c-6 1-9 5-9 11h9v18Zm29 0V20C29 8 36 1 48 0v7c-6 1-9 5-9 11h9v18Z"/></svg>
           <blockquote>
-            <p>Working with Rafael has been a huge pleasure. He communicates well, does excellent work, and manages himself without being asked. I would recommend him to anyone!!</p>
+            <p>Working with Rafael has been a huge pleasure. He communicates well, does excellent work, and manages himself without being asked.</p>
           </blockquote>
-          <figcaption>
-            <span class="stars" aria-label="Rated 5 out of 5">★★★★★</span>
-            Client · CMiC ↔ ADP API integration · via Upwork
-          </figcaption>
+          <figcaption>Upwork client · CMiC <span class="via">↔</span> ADP API integration</figcaption>
         </figure>
         <div class="quote-side">
           <p class="quote-big">5.0<span>/5</span></p>
@@ -194,7 +187,7 @@
       <div class="wrap">
         <header class="section-head">
           <p class="kicker">Services</p>
-          <h2>Where I can help your team</h2>
+          <h2>Integrations, APIs and pipelines for regulated teams</h2>
           <p class="section-sub">I'm strongest where reliability and security matter more than hype: systems that move money, health data or payroll between platforms.</p>
         </header>
 
@@ -270,16 +263,20 @@
                 <desc id="hr-desc">The HR system sends a signed webhook to a receiver that verifies it and enqueues a message. A processor claims the event in Table Storage, fetches the employee from the HR API, merges it with the existing worker in the care platform and upserts it. Permanent failures go to a poison queue.</desc>
                 <defs>
                   <marker id="arw2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" class="d-arrowhead"/></marker>
+                  <marker id="arw2m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" class="d-arrowhead-main"/></marker>
+                  <marker id="arw2w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" class="d-arrowhead-warn"/></marker>
                 </defs>
-                <g class="d-edges" marker-end="url(#arw2)">
+                <g class="d-edges d-main" marker-end="url(#arw2m)">
                   <path d="M126 56h50"/>
                   <path d="M332 56h48"/>
                   <path d="M444 82v54"/>
+                </g>
+                <g class="d-edges" marker-end="url(#arw2)">
                   <path d="M380 192v28H75v26"/>
                   <path d="M400 192v34H201v20"/>
                   <path d="M427 192v54"/>
                 </g>
-                <g class="d-edges d-edge-warn" marker-end="url(#arw2)">
+                <g class="d-edges d-edge-warn" marker-end="url(#arw2w)">
                   <path d="M490 192v54"/>
                 </g>
                 <g class="d-node"><rect x="16" y="30" width="110" height="52" rx="10"/><text x="71" y="52">HR system</text><text x="71" y="68" class="d-sub">signed webhook</text></g>
@@ -295,7 +292,7 @@
             </div>
             <div class="project-body">
               <div class="badges"><span class="badge">Client work · Upwork</span><span class="badge badge-soft">Open-source template</span></div>
-              <h3>HRIS → care-platform onboarding sync</h3>
+              <h3>HRIS <span class="via">→</span> care-platform onboarding sync</h3>
               <p class="project-summary">A US home-care organisation with several locations was re-typing every new hire from Paylocity into AxisCare. I built a serverless integration that does it on its own, and published a sanitised template of the architecture.</p>
               <ul class="points">
                 <li><strong>Fast, safe intake:</strong> HMAC-SHA256 signatures with a 5-minute replay window; the receiver only verifies and enqueues, then returns 202.</li>
@@ -322,9 +319,9 @@
                 <title id="adf-title">Azure Data Factory ingestion architecture</title>
                 <desc id="adf-desc">ADP and Greenhouse APIs feed an Azure Data Factory pipeline that looks up a watermark, gets a token, copies pages of data and updates the watermark, writing into raw-zone folders in Azure Data Lake Storage Gen2.</desc>
                 <defs>
-                  <marker id="arw3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" class="d-arrowhead"/></marker>
+                  <marker id="arw3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" class="d-arrowhead-main"/></marker>
                 </defs>
-                <g class="d-edges" marker-end="url(#arw3)">
+                <g class="d-edges d-main" marker-end="url(#arw3)">
                   <path d="M146 76h28"/>
                   <path d="M146 224h28"/>
                   <path d="M352 76h24"/>
@@ -351,7 +348,7 @@
             </div>
             <div class="project-body">
               <div class="badges"><span class="badge">Client work · Upwork</span><span class="badge badge-soft">Data integration</span></div>
-              <h3>ADP &amp; Greenhouse → Azure Data Lake</h3>
+              <h3>ADP &amp; Greenhouse <span class="via">→</span> Azure Data Lake</h3>
               <p class="project-summary">A US client wanted its HR and recruiting data out of ADP and Greenhouse and into its data lake. I designed and built an Azure Data Factory platform that lands both in Azure Data Lake Storage Gen2 on a schedule.</p>
               <ul class="points">
                 <li><strong>Locked-down sources:</strong> OAuth 2.0 with mTLS client certificates for ADP; the bearer token is fetched per run and passed through pipeline variables.</li>
@@ -373,11 +370,14 @@
                 <desc id="us-desc">An Angular web app calls the API. The API reads from an in-memory cache, then Redis, then Cosmos DB, and publishes clicks to Event Hubs. An analytics worker consumes clicks and writes aggregated stats to Cosmos DB.</desc>
                 <defs>
                   <marker id="arw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" class="d-arrowhead"/></marker>
+                  <marker id="arwm" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" class="d-arrowhead-main"/></marker>
                 </defs>
-                <g class="d-edges" marker-end="url(#arw)">
+                <g class="d-edges d-main" marker-end="url(#arwm)">
                   <path d="M110 64h56"/>
-                  <path d="M262 84v44"/>
+                  <path d="M262 88v40"/>
                   <path d="M262 176v44"/>
+                </g>
+                <g class="d-edges" marker-end="url(#arw)">
                   <path d="M318 64h66"/>
                   <path d="M436 88v132"/>
                   <path d="M384 248h-66"/>
@@ -417,22 +417,22 @@
           <article class="project project-feature project-flip" data-tags="ai">
             <div class="project-media project-chat" aria-hidden="true">
               <div class="chat">
-                <div class="msg msg-me"><span class="file">📄 factura-ferreteria.pdf</span></div>
+                <div class="msg msg-me"><span class="file"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8Z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg>factura-ferreteria.pdf</span></div>
                 <div class="msg msg-bot">
-                  <p class="msg-title">Invoice read ✓</p>
+                  <p class="msg-title"><svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Invoice read</p>
                   <dl class="kv">
-                    <dt>Supplier RNC</dt><dd>1-01-XXXXX-X ✓</dd>
-                    <dt>e-NCF</dt><dd>E310000000XXX ✓</dd>
+                    <dt>Supplier RNC</dt><dd>1-31-•••••-7 <svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></dd>
+                    <dt>e-NCF</dt><dd>E310000004182 <svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></dd>
                     <dt>Date</dt><dd>2026-10-14</dd>
                     <dt>Subtotal</dt><dd>RD$ 4,237.29</dd>
                     <dt>ITBIS 18%</dt><dd>RD$ 762.71</dd>
-                    <dt>Total</dt><dd>RD$ 5,000.00 ✓</dd>
+                    <dt>Total</dt><dd>RD$ 5,000.00 <svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></dd>
                   </dl>
                   <p class="msg-q">Goods or service?</p>
                   <div class="msg-btns"><span>Goods</span><span>Service</span></div>
                 </div>
                 <div class="msg msg-me"><span class="cmd">/export606</span></div>
-                <div class="msg msg-bot"><span class="file">📎 DGII_F_606_…_202610.TXT</span></div>
+                <div class="msg msg-bot"><span class="file"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m21 11-8.6 8.6a5 5 0 0 1-7-7l8.6-8.6a3.3 3.3 0 0 1 4.7 4.7l-8.6 8.6a1.7 1.7 0 0 1-2.4-2.4l8-8"/></svg>DGII_F_606_…_202610.TXT</span></div>
               </div>
             </div>
             <div class="project-body">
@@ -503,12 +503,12 @@
               <p>Security work on the bank's business applications, a .NET service that converts SharePoint DOCX documents to PDF, automated deployments and mentoring through code review.</p>
             </article>
             <article class="nda-card" data-tags="dotnet client">
-              <p class="nda-org">Upwork client · 2025–2026 · ★ 5.0</p>
-              <h4>CMiC ↔ ADP API integration</h4>
+              <p class="nda-org">Upwork client · 2025–2026 · rated 5.0</p>
+              <h4>CMiC <span class="via">↔</span> ADP API integration</h4>
               <p>Connected a construction ERP (CMiC) with ADP payroll across several business modules, working independently with the client's team.</p>
             </article>
             <article class="nda-card" data-tags="client">
-              <p class="nda-org">Upwork client · 2025–2026 · ★ 5.0</p>
+              <p class="nda-org">Upwork client · 2025–2026 · rated 5.0</p>
               <h4>API &amp; full-stack product work</h4>
               <p>API development and integrations plus Next.js / MERN features over a long-running engagement, endorsed as solution-oriented.</p>
             </article>
@@ -617,13 +617,13 @@
 
   <footer class="site-footer">
     <div class="wrap footer-inner">
-      <p>© <span id="year">2026</span> Rafael Tobías Genao · Hand-built, no framework.</p>
+      <p>© <span id="year">2026</span> Rafael Tobías Genao · Hand-built, no framework</p>
       <ul class="social">
         <li><a href="https://github.com/TobiasRafael" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4 1.3-4-2-6-2.5m12 5v-3.5a3 3 0 0 0-.9-2.4c3-.3 6-1.5 6-6.6a5.2 5.2 0 0 0-1.4-3.6 4.8 4.8 0 0 0-.1-3.6s-1.1-.3-3.7 1.4a12.7 12.7 0 0 0-6.6 0C5.7 1.8 4.6 2.1 4.6 2.1a4.8 4.8 0 0 0-.1 3.6A5.2 5.2 0 0 0 3 9.3c0 5.1 3 6.3 6 6.6a3 3 0 0 0-.9 2.4V22"/></svg></a></li>
         <li><a href="https://www.linkedin.com/in/rafael-genao/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/></svg></a></li>
         <li><a href="https://www.upwork.com/freelancers/~01bac0dd7a25d7517b" target="_blank" rel="noopener" aria-label="Upwork"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6v5a4 4 0 0 0 8 0V6m0 5c1 4 3 6 6 6a4 4 0 0 0 0-8c-3 0-4 3-5 6l-2 7"/></svg></a></li>
       </ul>
-      <a class="to-top" href="#top">Back to top ↑</a>
+      <a class="to-top" href="#top">Back to top <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></a>
     </div>
   </footer>
 

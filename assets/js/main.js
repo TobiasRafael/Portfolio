@@ -65,24 +65,6 @@
       });
     }, { rootMargin: "-45% 0px -50% 0px" });
     sections.forEach((s) => navObserver.observe(s));
-
-    /* ---------- Reveal on scroll ---------- */
-    const revealTargets = document.querySelectorAll(
-      ".section-head, .service, .project, .nda-card, .edu-item, .skill-group, .contact-card, .stat"
-    );
-    const revealObserver = new IntersectionObserver((entries) => {
-      entries.forEach((entry) => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add("is-in");
-          revealObserver.unobserve(entry.target);
-        }
-      });
-    }, { rootMargin: "0px 0px -8% 0px", threshold: 0.08 });
-
-    revealTargets.forEach((el) => {
-      el.classList.add("reveal");
-      revealObserver.observe(el);
-    });
   }
 
   /* ---------- Footer year ---------- */
